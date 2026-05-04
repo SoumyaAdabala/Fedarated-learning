@@ -50,5 +50,3 @@ Demonstrate that **Federated Learning achieves near-centralized accuracy** while
 - Data remains **local to clients**
 
 ---
-
-## 📁 Project Structure
